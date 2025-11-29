@@ -26,3 +26,10 @@ lo que contenga algo y después las letras"ue".
 8. Las apariciones de la palabra elfo (solo esa palabra y en minúscula) 
 junto con 2 líneas por encima.
     grep -w -B 2 "elfo" anillo.txt
+
+9. Las apariciones de compañía (da igual mayúscula que minúscula) 
+y 1 línea por debajo.
+    grep -i -A 1 "compañía" anillo.txt 
+
+10. Líneas donde aparezca la palabra Gandalf y además también 
+aparezca la palabra Gris.
