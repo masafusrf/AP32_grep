@@ -33,3 +33,4 @@ y 1 línea por debajo.
 
 10. Líneas donde aparezca la palabra Gandalf y además también 
 aparezca la palabra Gris.
+    grep "Gandalf" anillo.txt | grep "Gris"
