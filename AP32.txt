@@ -1,0 +1,4 @@
+1. grep "agujero" anillo.txt
+2. grep -wi "agujero" anillo.txt 
+3. grep -w "anillo" anillo.txt
+4. grep -vin "anillo" anillo.txt
