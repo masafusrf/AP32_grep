@@ -22,3 +22,7 @@
 las palabras fue y que, para ello buscaré 
 lo que contenga algo y después las letras"ue".
     grep '.ue' anillo.txt 
+
+8. Las apariciones de la palabra elfo (solo esa palabra y en minúscula) 
+junto con 2 líneas por encima.
+    grep -w -B 2 "elfo" anillo.txt
